@@ -1,0 +1,2 @@
+# YENOS Portfolio
+Static HTML/CSS/JS website. Upload the contents of this directory to a new public repository `yenos-portfolio`. In Settings > Pages choose Deploy from a branch, main, / (root), Save. Open index.html locally for a preview. Review PDFs for personal information before publishing. Add verified contact links in index.html when ready. Add future projects as new HTML pages and cards. No build step required.

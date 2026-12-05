@@ -1,1 +1,202 @@
 :root{color-scheme:light;--bg:#faf9f4;--ink:#29465a;--muted:#526b7b;--panel:#e8f0f2;--card:#fffefa;--line:#ccdce1;--accent:#41647c;--sage:#dce9df;--button:#344f64;--on:#fff}html[data-theme=dark]{color-scheme:dark;--bg:#111c2c;--ink:#e3edf6;--muted:#b1c4d5;--panel:#1b3043;--card:#172638;--line:#3b5266;--accent:#a9c9e0;--sage:#29483f;--button:#b6d2e4;--on:#132638}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,sans-serif}a{color:var(--accent)}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px max(5vw,20px);border-bottom:1px solid var(--line);flex-wrap:wrap}header a{text-decoration:none}nav{display:flex;gap:20px;flex-wrap:wrap}.brand{font-family:Georgia,serif;letter-spacing:3px;font-weight:bold}button,.outline,.button{font:inherit;border:1px solid var(--line);border-radius:30px;padding:10px 20px;background:var(--card);color:var(--ink);text-decoration:none;cursor:pointer;display:inline-block}.button{background:var(--button);color:var(--on);border-color:var(--button)}main{max-width:1100px;margin:auto;padding:0 24px}section{padding:64px 0;border-bottom:1px solid var(--line);scroll-margin-top:20px}.hero{text-align:center;padding:65px 0 85px;background:radial-gradient(ellipse at center,var(--panel),transparent 70%)}.logo{width:135px;color:var(--accent)}[data-theme=dark] .logo{filter:drop-shadow(0 0 12px #8caac477)}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.15;margin:12px 0 20px}h1{font-size:clamp(40px,6vw,78px)}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:27px}p{max-width:75ch}.hero p{margin:12px auto}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2.5px;color:var(--muted);font-weight:600}.motto{font-family:Georgia,serif;font-style:italic;color:var(--accent);padding-bottom:20px}.project{display:grid;grid-template-columns:1.4fr 1fr;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}.project-copy,.metrics{padding:30px}.metrics{background:var(--panel);border-radius:12px}.project .metrics{border-radius:0}.metric{display:flex;flex-direction:column;border-bottom:1px solid var(--line);padding:12px 0}.metric strong{font:36px Georgia,serif}.metric span,.muted{color:var(--muted);font-size:14px}.tags,.actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}.tags span{background:var(--sage);border-radius:20px;padding:5px 13px;font-size:13px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.paper{display:block;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink)}.paper:hover,.outline:hover{border-color:var(--accent)}.paper span{font-size:12px;color:var(--muted)}footer{padding:30px 5vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-family:Georgia,serif}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:20px 0}td,th{text-align:left;padding:12px;border-bottom:1px solid var(--line)}.bar{height:15px;background:var(--card);border-radius:20px;overflow:hidden}.bar div{height:100%;background:var(--accent)}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:var(--card);padding:10px}@media(max-width:700px){header{justify-content:center}nav{justify-content:center;gap:12px}main{padding:0 18px}section{padding:42px 0}.project,.cards{grid-template-columns:1fr}.project-copy,.metrics{padding:22px}.hero{padding:40px 0 60px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* YENELUNE CELESTIAL EDITION */
+
+:root {
+    --bg: #E9E6E3;
+    --ink: #302A38;
+    --muted: #49424F;
+    --panel: #E3DFE4;
+    --card: #F1EEEB;
+    --line: #BFB6C4;
+    --accent: #685477;
+    --sage: #DCE3DA;
+    --button: #756383;
+    --on: #FFFFFF;
+}
+
+html[data-theme=dark] {
+    --bg: #292B38;
+    --ink: #F5F1F8;
+    --muted: #DDD6E5;
+    --panel: #3D3E4D;
+    --card: #343644;
+    --line: #5C586C;
+    --accent: #DECDED;
+    --sage: #35433E;
+    --button: #D6C5E4;
+    --on: #302839;
+}
+
+body {
+    isolation: isolate;
+    min-height: 100vh;
+    transition: background-color .6s, color .6s;
+}
+
+header {
+    background: var(--bg);
+    background: color-mix(in srgb, var(--bg) 78%, transparent);
+    backdrop-filter: blur(18px);
+}
+
+.brand {
+    letter-spacing: 2px;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.hero {
+    background: transparent;
+    min-height: 76vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    color: var(--accent);
+    filter: drop-shadow(0 0 18px #A99ABC66);
+}
+
+[data-theme=dark] .logo {
+    filter: drop-shadow(0 0 22px #DECDED66);
+}
+
+.project, .paper {
+    box-shadow: 0 12px 40px #51415F12;
+    transition: background-color .6s, border-color .6s;
+}
+
+.celestial-sky {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.day-sky, .night-sky {
+    position: absolute;
+    inset: 0;
+    transition: opacity 1s ease;
+}
+
+.day-sky {
+    opacity: 1;
+    background:
+        radial-gradient(ellipse at 82% 12%,
+        #FFF5DFB0, transparent 38%),
+        radial-gradient(ellipse at 15% 60%,
+        #D6C8E480, transparent 50%),
+        linear-gradient(145deg,
+        #E9E6E3, #E4DCE8, #E9E6E3);
+}
+
+.night-sky {
+    opacity: 0;
+    background:
+        radial-gradient(ellipse at 25% 35%,
+        #68547760, transparent 55%),
+        radial-gradient(ellipse at 85% 75%,
+        #71688B40, transparent 45%),
+        linear-gradient(145deg,
+        #252735, #343344, #292B38);
+}
+
+[data-theme=dark] .day-sky {
+    opacity: 0;
+}
+
+[data-theme=dark] .night-sky {
+    opacity: 1;
+}
+
+.cloud {
+    position: absolute;
+    width: 55vw;
+    height: 15vh;
+    border-radius: 50%;
+    background: #FFFFFF;
+    filter: blur(45px);
+    opacity: .35;
+    animation: cloud-drift 24s ease-in-out infinite alternate;
+}
+
+@keyframes cloud-drift {
+    from { transform: translateX(-8vw); }
+    to { transform: translateX(16vw); }
+}
+
+.star {
+    position: absolute;
+    border-radius: 50%;
+    background: #F5EAFB;
+    box-shadow: 0 0 6px #DECDED;
+    animation: twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: .12; }
+    to { opacity: .8; }
+}
+
+.meteor {
+    position: absolute;
+    width: 95px;
+    height: 1px;
+    background: linear-gradient(
+        90deg, transparent, #F5EAFB);
+    transform: rotate(-35deg);
+    opacity: 0;
+    animation: shooting-star 12s linear infinite;
+}
+
+@keyframes shooting-star {
+    0%, 75% {
+        opacity: 0;
+        transform: translate(0,0) rotate(-35deg);
+    }
+    77% { opacity: .8; }
+    84%, 100% {
+        opacity: 0;
+        transform: translate(240px,-170px) rotate(-35deg);
+    }
+}
+
+html:not([data-theme=dark]) .night-sky *,
+html[data-theme=dark] .day-sky * {
+    animation-play-state: paused;
+}
+
+html[data-motion=paused] .celestial-sky * {
+    animation-play-state: paused;
+}
+
+.theme-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+#motion {
+    font-size: 12px;
+    padding: 8px 14px;
+}
+
+@media(max-width: 700px) {
+    .brand { font-size: 13px; }
+    .hero { min-height: 65vh; }
+    .cloud { width: 80vw; }
+    .star:nth-child(n+65) { display: none; }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

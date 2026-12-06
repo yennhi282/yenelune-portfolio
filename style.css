@@ -200,3 +200,27 @@ html[data-motion=paused] .celestial-sky * {
         transition: none !important;
     }
 }
+
+/* Celestial Champagne V2.1 */
+:root{--bg:#f8f5ef;--ink:#152840;--muted:#46576a;--panel:#eee5d8;--card:#fffdf8;--line:#d5c8b6;--accent:#735532;--sage:#eee5d8;--button:#152840;--on:#fffdf8}
+html[data-theme=dark]{--bg:#152840;--ink:#f8f5ef;--muted:#cbd6e1;--panel:#203b52;--card:#1b3045;--line:#536477;--accent:#f0d5af;--sage:#29435a;--button:#f0d5af;--on:#152840}
+.day-sky{background:radial-gradient(ellipse at 80% 12%,#fffdf5,transparent 45%),radial-gradient(ellipse at 15% 70%,#e8d9c3,transparent 55%),linear-gradient(145deg,#f8f5ef,#eee5d8)}
+.night-sky{background:radial-gradient(ellipse at 80% 18%,#31516a,transparent 48%),radial-gradient(ellipse at 15% 85%,#29445b,transparent 50%),linear-gradient(145deg,#102238,#203b52)}
+.day-sky:after,.night-sky:after{content:'';position:absolute;right:5vw;top:12vh;width:clamp(85px,13vw,180px);aspect-ratio:1;border-radius:50%;pointer-events:none}
+.day-sky:after{background:radial-gradient(circle at 35% 45%,#fffdf6,#e3d6c0 65%,#f4eee2);opacity:.6;box-shadow:0 0 45px #fff9e9}
+.night-sky:after{background:radial-gradient(circle at 23% 45%,#d9c5a7 0%,#647588 22%,#20364d 55%,#102238 80%);opacity:.8;box-shadow:0 0 45px #91a7b22a}
+.star{background:#fff7e8;box-shadow:0 0 6px #f0d5af}
+.meteor{background:linear-gradient(90deg,transparent,#f0d5af)}
+.brand-art{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle}
+.brand-art img{display:block;width:100%;height:auto;object-fit:contain}
+.brand-art .night-logo{display:none}
+[data-theme=dark] .brand-art .day-logo{display:none}
+[data-theme=dark] .brand-art .night-logo{display:block}
+header .brand-art,footer .brand-art{width:126px}
+.hero-logo{width:min(360px,78vw);margin:0 auto 4px}
+.hero-logo .brand-art{width:100%}
+.hero h1 em{color:var(--accent)}
+.hero .eyebrow{color:var(--ink)}
+.project,.paper{box-shadow:0 12px 40px #15284012}
+header{position:relative;z-index:1}
+@media(max-width:700px){.hero-logo{width:min(280px,78vw)}header .brand-art{width:100px}.hero{min-height:65vh}}
